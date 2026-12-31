@@ -1,0 +1,116 @@
+07.01	Implemented	v0.5.0	test:historySurvivesRestartEncrypted reopened from disk in a second suite
+07.02	Implemented	v0.5.0	test:capturesTextImagesAndFiles on a named private pasteboard
+07.03	Implemented	v0.5.0	test:capturesTextImagesAndFiles PNG bytes round trip. TIFF is stored as PNG
+07.04	Implemented	v0.5.0	test:capturesTextImagesAndFiles paths are kept, not file contents
+07.05	Implemented	v0.5.0	test:searchPinsAndCollections
+07.06	Implemented	v0.5.0	test:searchPinsAndCollections pins survive clearing and expiry
+07.07	Implemented	v0.5.0	test:searchPinsAndCollections
+07.08	Experimental	v0.5.0	test:plainPasteDropsFormatting proves the text and the permission check. The ⌘V keystroke into another app needs Accessibility and was not exercised live
+07.09	Experimental	v0.5.0	test:pasteQueueRunsInOrder proves order with a stand-in keystroke. Pasting into another app was not exercised live
+07.10	Implemented	v0.5.0	test:readsTextInImages Vision on this Mac
+07.11	Implemented	v0.5.0	test:transformsText 14 changes
+07.12	Implemented	v0.5.0	test:deduplicatesExpiresAndLimits
+07.13	Implemented	v0.5.0	test:deduplicatesExpiresAndLimits
+07.14	Implemented	v0.5.0	test:deduplicatesExpiresAndLimits
+07.15	Implemented	v0.5.0	test:excludesPrivateAndPasswordApps custom bundle IDs, current and previous front app
+07.16	Implemented	v0.5.0	test:excludesPrivateAndPasswordApps 13 known managers plus the nspasteboard.org markers
+07.17	Implemented	v0.5.0	test:privateModeStopsReading the timer is released
+07.18	Implemented	v0.5.0	test:historySurvivesRestartEncrypted AES-GCM, no plaintext in any database file. Tests use an in-memory key store, not the Keychain
+07.19	Experimental	v0.5.0	test:pinnedClipsSyncEncrypted two stores through one folder. Runs on request only and not tried between two Macs
+08.01	Experimental	v0.5.0	test:treemapFillsItsRectangle layout, test:scanMeasuresFoldersAndKinds data. Click to drill in and the look were checked by render only
+08.02	Implemented	v0.5.0	test:scanMeasuresFoldersAndKinds
+08.03	Implemented	v0.5.0	test:scanMeasuresFoldersAndKinds
+08.04	Implemented	v0.5.0	test:findsExactDuplicatesOnly size, partial hash, then SHA-256. Hard links are not counted
+08.05	Implemented	v0.5.0	test:groupsSimilarImages Vision feature prints, first 400 images
+08.06	Implemented	v0.5.0	test:findsTemporaryCachesAndOldDownloads
+08.07	Implemented	v0.5.0	test:findsTemporaryCachesAndOldDownloads
+08.08	Implemented	v0.5.0	test:findsTemporaryCachesAndOldDownloads modified and added dates must both be old
+08.09	Implemented	v0.5.0	test:unusedNeedsEvidence shares the Applications check. Apps without a Spotlight record are not listed
+08.10	Implemented	v0.5.0	test:growthIsRecordedSparsely one point per six hours, recorded while a view or alert is active
+08.11	Implemented	v0.5.0	test:lowSpaceWarnsOnce opt-in, with slack so it does not repeat
+08.12	Implemented	v0.5.0	test:cleanupIsPreviewedThenTrashed
+08.13	Experimental	v0.5.0	test:cleanupIsPreviewedThenTrashed uses a stand-in Trash folder. The macOS Trash call itself was not exercised, to leave the real Trash alone
+08.14	Implemented	v0.5.0	test:renamesSafelyAndUndoes swaps, collisions and undo
+08.15	Implemented	v0.5.0	test:organizesAndUndoes
+08.16	Implemented	v0.5.0	test:watchedFolderSortsNewFiles real FSEvents, opt-in per folder
+08.17	Implemented	v0.5.0	test:tagsRoundTrip Finder tags
+08.18	Experimental	v0.5.0	test:previewsRender Quick Look thumbnail. The preview panel was not tested
+08.19	Implemented	v0.5.0	test:bookmarksFollowMovedFolders
+08.20	Implemented	v0.5.0	test:comparesFiles bytes, and lines for text
+08.21	Implemented	v0.5.0	test:checksumsMatchPublishedValues SHA-256, SHA-512, SHA-1, MD5
+08.22	Implemented	v0.5.0	test:convertsImagesDocumentsAndLists images, documents and property lists. Audio and video belong to Media
+08.23	Implemented	v0.5.0	test:editsMetadataWithoutRecompressing image description, author, location, and file dates
+08.24	Implemented	v0.5.0	test:syncKeepsNewerAndExtras one way
+08.25	Implemented	v0.5.0	test:watchReportsChanges real FSEvents
+08.26	Implemented	v0.5.0	test:folderIconsSetAndClear
+08.27	Implemented	v0.5.0	test:scanMeasuresFoldersAndKinds
+08.28	Implemented	v0.5.0	test:smartFoldersPersist saved searches inside Workstation, not Finder smart folders
+08.29	Implemented	v0.5.0	test:filtersCombine
+08.30	Experimental	v0.5.0	test:diskReadingFollowsDemand proves it with injected drives and notifications. Physically unplugging a drive was not tried
+08.31	Implemented	v0.5.0	test:benchmarkMeasuresAndCleansUp on the internal drive. External drive throughput was not measured
+08.32	Implemented	v0.5.0	test:systemVolumesReadTheStartupDisk real startup volume, others through injected drives
+08.33	Experimental	v0.5.0	test:ejectExplainsItself preview and refusal only. No drive was ejected during development
+08.34	Implemented	v0.5.0	test:listsAppsHoldingFiles real lsof on a temporary folder. Only this person's processes are visible
+08.35	Implemented	v0.5.0	test:findsBrokenLinks symbolic links, and saved places through test:renamedDriveIsRecognised
+08.36	Implemented	v0.5.0	test:renamedDriveIsRecognised warns which saved places need the missing drive, with injected drives
+08.37	Implemented	v0.5.0	test:driveStartsItsMode opt-in per drive, with injected drives
+08.38	Implemented	v0.5.0	test:renamedDriveIsRecognised saved libraries are followed by volume UUID
+08.39	Implemented	v0.5.0	test:findsTheLibraryOnARenamedDrive reads only. Also test:doesNotGuess and test:signatureWorkflowRunsEndToEnd. Fixtures, never the live library
+08.40	Experimental	v0.5.0	test:modelFoldersAreRecognised validates, follows and updates the record of a model folder. Ollama's own location setting is not changed
+08.41	Implemented	v0.5.0	test:migrationCrossesPhysicalDrives from the internal disk to the external SSD, also test:migrationVerifiesBeforeOfferingTrash, test:verifiedMovesRefuseWhatTheyCannotCopy and test:cancelledCopyLeavesNothing
+08.42	Implemented	v0.5.0	test:backupsRunWhenDue only while Workstation runs. Not a Time Machine replacement
+08.43	Implemented	v0.5.0	test:driveHealthIsHonest real diskutil on the startup disk. Drives that do not report show Unavailable
+09.01	Implemented	v0.6.0	test:inventoryReadsBundles
+09.02	Implemented	v0.6.0	test:factsBreakDownSizeAndAccess
+09.03	Experimental	v0.6.0	test:updatesReadAppcasts HTTPS Sparkle feeds, on request. No live server was contacted, and App Store apps are not covered
+09.04	Blocked	v0.6.0	test:homebrewAbsenceIsExplained Homebrew is not installed. The adapter reports that and stays unavailable
+09.05	Blocked	v0.6.0	test:homebrewAbsenceIsExplained Homebrew is not installed. Parsing is tested, updating is not
+09.06	Experimental	v0.6.0	test:uninstallMovesAppAndLeftovers with a fixture app and a stand-in Trash. The macOS Trash call and apps that need an administrator were not exercised
+09.07	Implemented	v0.6.0	test:uninstallMovesAppAndLeftovers also test:leftoversAndOrphans
+09.08	Implemented	v0.6.0	test:leftoversAndOrphans by bundle ID and vendor. Shown as possible, never as certain
+09.09	Experimental	v0.6.0	test:factsBreakDownSizeAndAccess lists apps that bundle login helpers and opens Login Items settings. macOS gives other apps no list of login items
+09.10	Implemented	v0.6.0	test:backgroundServicesAreListed launch agents and daemons, read only
+09.11	Experimental	v0.6.0	test:factsBreakDownSizeAndAccess shows what an app declares it may ask for. macOS does not reveal what was granted
+09.12	Implemented	v0.6.0	test:usageIsOptIn off by default, kept on this Mac for 90 days
+09.13	Implemented	v0.6.0	test:unusedNeedsEvidence
+09.14	Implemented	v0.6.0	test:signaturesAreChecked valid, unsigned and tampered
+09.15	Implemented	v0.6.0	test:versionChangesAreLogged between refreshes
+09.16	Implemented	v0.6.0	test:architectureComesFromTheBinary
+09.17	Implemented	v0.6.0	test:architectureComesFromTheBinary Intel-only binaries are marked as needing Rosetta
+09.18	Experimental	v0.6.0	test:defaultAppsAreRead reads the live default and previews the change. Setting one was not exercised, because it changes a real system setting
+09.19	Implemented	v0.6.0	test:installHistoryParses macOS installer receipts, plus added and removed apps in test:versionChangesAreLogged
+10.01	Implemented	v0.6.0	test:zipRoundTrip
+10.02	Implemented	v0.6.0	test:sevenZipRoundTrip
+10.03	Experimental	v0.6.0	test:extractsRAR a hand-built stored RAR 4 file. Compressed RAR relies on libarchive and has not been tried. Encrypted RAR is not supported
+10.04	Implemented	v0.6.0	test:tarRoundTrips
+10.05	Implemented	v0.6.0	test:otherFormatsRoundTrip tar.xz, tar.bz2 and cpio. ISO, CAB, XAR and LHA are read by libarchive without a test here. Zstandard cannot be written
+10.06	Implemented	v0.6.0	test:passwordsWorkAndStayPrivate AES-256 ZIP. The password goes through a private terminal, never the process arguments. ZIP only
+10.07	Implemented	v0.6.0	test:levelsChangeSize
+10.08	Implemented	v0.6.0	test:splitsAndJoins plain numbered parts, not spanned ZIP volumes
+10.09	Implemented	v0.6.0	test:batchExtractionReportsEachFailure
+10.10	Implemented	v0.6.0	test:batchExtractionReportsEachFailure also shown by every round trip. Unsafe archives say why
+10.11	Experimental	v0.6.0	test:pagesRenderInIsolatedSuites the drop area renders and feeds the tested compress command. A physical drag was not automated
+10.12	Experimental	v0.6.0	test:finderServicesHandOverFiles the Services handler works from a pasteboard. The built app declares both services. The Finder menu itself was not opened
+10.13	Implemented	v0.6.0	test:damageIsDetected
+10.14	Implemented	v0.6.0	test:progressAndCancellation
+21.01	Implemented	v0.9.0	test:signatureWorkflowRunsEndToEnd Steam, with Mac games and emulators in test:appGamesGetTheirArguments
+21.02	Implemented	v0.9.0	test:signatureWorkflowRunsEndToEnd library list, manifests, and repair in test:repairBacksUpAndChangesOnePath. Fixtures only
+21.03	Implemented	v0.9.0	test:signatureWorkflowRunsEndToEnd each game names its drive
+21.04	Experimental	v0.9.0	test:settingsReturnWhenTheGameCloses checks the exact steam:// link with a stand-in opener. No game or Steam was opened during development
+21.05	Implemented	v0.9.0	test:settingsReturnWhenTheGameCloses mode, settings and arguments per game
+21.06	Experimental	v0.9.0	Lists controllers, battery and features through GameController. No controller was connected, so nothing was verified on hardware
+21.07	Experimental	v0.9.0	Live buttons, sticks and triggers while the page is open. No controller was connected, so nothing was verified on hardware
+21.08	Experimental	v0.9.0	Per-game controller light through GameController, unverified on hardware. Keyboard lighting depends on a control from the Peripherals module
+21.09	Experimental	v0.9.0	test:settingsReturnWhenTheGameCloses applies and restores a resolution control with a simulated display. Real modes depend on the Displays module
+21.10	Experimental	v0.9.0	test:settingsReturnWhenTheGameCloses covers the same path. Refresh rate depends on a control from the Displays module and was not tried on hardware
+21.11	Experimental	v0.9.0	test:appGamesGetTheirArguments passes MTL_HUD_ENABLED, so Apple's display shows FPS in Metal games opened directly. Not possible through Steam, and not seen live
+21.12	Experimental	v0.9.0	test:appGamesGetTheirArguments the same Metal display draws frame times. Workstation cannot read or record them from another app
+21.13	Experimental	v0.9.0	test:playtimeAddsUp records the hottest macOS thermal state in a session. Temperatures have no public interface
+21.14	Implemented	v0.9.0	test:playtimeAddsUp
+21.15	Implemented	v0.9.0	test:playtimeAddsUp from launch to quit as Workstation sees it. Steam's own totals are not read
+21.16	Implemented	v0.9.0	test:savesBackUpAndRestore
+21.17	Experimental	v0.9.0	test:appGamesGetTheirArguments recognises 11 emulators and opens a chosen file with one. None is installed, so opening was not tried
+21.18	Experimental	v0.9.0	test:bottlesAreListed finds bottles and CrossOver launchers. CrossOver is not installed, so launching was not tried
+21.19	Implemented	v0.9.0	test:settingsReturnWhenTheGameCloses for Steam, and test:appGamesGetTheirArguments for Mac games
+21.20	Experimental	v0.9.0	test:appsAreAskedNotForced politely asks listed apps to quit, tested with a stand-in. They are not reopened afterwards
+21.21	Implemented	v0.9.0	test:settingsReturnWhenTheGameCloses keeps changes the person made meanwhile. Also test:failedLaunchRestoresAtOnce

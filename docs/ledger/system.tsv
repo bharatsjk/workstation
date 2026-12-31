@@ -1,0 +1,114 @@
+02.01	Implemented	v0.2.0	test:cpuTicksBecomeUsage test:liveReadingsAreReal host_processor_info ticks per core
+02.02	Implemented	v0.2.0	test:liveClustersMatchTheChip Core type from the device tree, checked against hw.perflevel
+02.03	Experimental	v0.2.0	IOAccelerator driver statistics, an undocumented key. Shown as a driver estimate. test:samplingFollowsDemand covers publishing only
+02.04	Implemented	v0.2.0	test:liveReadingsAreReal vm_statistics64 split into apps, wired, compressed and cached
+02.05	Implemented	v0.2.0	test:liveReadingsAreReal test:samplingFollowsDemand Kernel pressure level; used memory is only a detail
+02.06	Implemented	v0.2.0	test:liveReadingsAreReal vm.swapusage
+02.07	Experimental	v0.2.0	Battery pack temperature only (test:livePowerSourceIsRead). macOS has no public way to read chip sensors, shown as unavailable
+02.08	Experimental	v0.2.0	ProcessInfo.thermalState level and warning. Clock speeds are not public and real throttling was not provoked. test:alertsFireOncePerEpisode
+02.09	Blocked	v0.2.0	Fan speed needs private SMC access. Shown as unavailable
+02.10	Implemented	v0.2.0	test:livePowerSourceIsRead test:batteryFieldsAreDecoded
+02.11	Implemented	v0.2.0	test:batteryFieldsAreDecoded Voltage times current. Live read tested on adapter, discharge with a fixture
+02.12	Experimental	v0.2.0	Per-process energy from rusage and whole-Mac load from undocumented battery telemetry. Labeled as estimates, not checked against a meter
+02.13	Implemented	v0.2.0	test:driveHealthReadsSmart SMART status of the internal drive. USB drives show unavailable
+02.14	Implemented	v0.2.0	test:ratesNeedTwoReadingsAndIgnoreResets test:liveReadingsAreReal IOBlockStorageDriver byte counters
+02.15	Implemented	v0.2.0	test:ratesNeedTwoReadingsAndIgnoreResets test:liveReadingsAreReal 64-bit interface counters, en interfaces only
+02.16	Implemented	v0.2.0	test:liveProcessCostMatchesTheKernel Processes of the signed-in user. Others need administrator rights, stated in the page
+02.17	Implemented	v0.2.0	test:processesRankAndSurvivePidReuse By CPU, memory or energy
+02.18	Implemented	v0.2.0	test:processesRankAndSurvivePidReuse Background filter in the process list
+02.19	Implemented	v0.2.0	test:forceQuitStopsOnlyTheConfirmedProcess test:protectedProcessesAreRefused Stops a real child process after confirmation
+02.20	Implemented	v0.2.0	test:historyAveragesAndShowsGaps Minute averages kept for a week, recorded while sampling
+02.21	Implemented	v0.2.0	test:alertsFireOncePerEpisode CPU, memory, heat, heavy process and swap
+02.22	Experimental	v0.2.0	Accessibility reply timeout of one second. Needs permission and was not tested against a hung app
+02.23	Experimental	v0.2.0	Lists launch agents and daemons with current CPU time and memory (test:startupItemsAreParsed). macOS does not expose launch delay or other apps' login items
+02.24	Experimental	v0.2.0	Pinned, ordered readings in the overlay and menu bar (test:pinnedReadingsKeepTheirOrder). In-app only, no WidgetKit extension
+02.25	Implemented	v0.2.0	test:historyAveragesAndShowsGaps Hour, day and week charts with gaps where nothing was recorded
+02.26	Experimental	v0.2.0	One status item shows three pinned readings when turned on. Text is tested by test:pinnedReadingsKeepTheirOrder. The live menu bar was not inspected
+02.27	Experimental	v0.2.0	Click-through panel. test:overlayHoldsSamplingOnlyWhileShown covers sampling, the live window was not inspected
+02.28	Experimental	v0.2.0	Overlay can sit above borderless games. No frame rate, not tested in a game, exclusive full screen may cover it
+02.29	Implemented	v0.2.0	test:reportIsWrittenWhereAsked Markdown report or CSV history
+02.30	Implemented	v0.2.0	test:liveHardwareOverview
+03.01	Implemented	v0.7.0	test:profilesApplyAndRestore Preview, apply and exact restore through the mode engine; display and wake backends simulated in the test
+03.02	Implemented	v0.7.0	test:profilesApplyAndRestore Preview, apply and exact restore through the mode engine; display and wake backends simulated in the test
+03.03	Implemented	v0.7.0	test:profilesApplyAndRestore Preview, apply and exact restore through the mode engine; display and wake backends simulated in the test. Id intelligence
+03.04	Implemented	v0.7.0	test:profilesApplyAndRestore Preview, apply and exact restore through the mode engine; display and wake backends simulated in the test
+03.05	Implemented	v0.7.0	test:profilesApplyAndRestore Preview, apply and exact restore through the mode engine; display and wake backends simulated in the test. Fifty-minute limit
+03.06	Implemented	v0.7.0	test:profilesApplyAndRestore Preview, apply and exact restore through the mode engine; display and wake backends simulated in the test. Id portable. Cannot turn on macOS Low Power Mode, which needs administrator rights
+03.07	Implemented	v0.7.0	test:customProfilesWorkLikeBuiltInOnes Editing belongs to the Modes page in the app shell
+03.08	Experimental	v0.7.0	Opt-in app to profile map, tested by calling the handler (test:profileFollowsTheFrontApp). Live app switching not verified
+03.09	Experimental	v0.7.0	List, hide and quit. test:idleAppsAreFoundAndHidden uses simulated apps, so hiding a real app is not verified
+03.10	Experimental	v0.7.0	Idle time since the module started, from activation events (test:idleAppsAreFoundAndHidden). Live events not verified
+03.11	Experimental	v0.8.0	test:unloadIdleRefusesRecentOrUnknownActivity and test:watchingUnloadsOnlyWhenAsked against a stub Ollama server. Not run on a real model
+03.12	Implemented	v0.7.0	test:alertsFireOncePerEpisode Opt-in, needs sampling to be on
+03.13	Implemented	v0.7.0	test:profilesApplyAndRestore test:customProfilesWorkLikeBuiltInOnes Keeps manual changes
+03.14	Experimental	v0.7.0	Event-driven notice from thermalState (test:alertsFireOncePerEpisode). Not verified on a hot Mac
+03.15	Implemented	v0.7.0	test:benchmarkMeasuresAndCleansUp Real CPU, memory and disk runs. The GPU part is optional and not asserted
+03.16	Implemented	v0.7.0	test:comparisonIgnoresNoise
+03.17	Implemented	v0.7.0	test:wakeControlRoundTrips test:realAssertionIsReleased
+03.18	Implemented	v0.7.0	test:wakeCommandsStartAndRelease test:cancelledWakeTimerReleasesAssertion
+03.19	Implemented	v0.7.0	test:livePowerSourceIsRead Lid state from the power root, docked means adapter plus external display
+03.20	Experimental	v0.7.0	Preview, one-minute warning, cancel and run tested with a simulated actor (test:scheduledActionsWarnRunAndCancel). Never run for real; ends if Workstation quits; needs Automation permission
+03.21	Experimental	v0.7.0	Preview, one-minute warning, cancel and run tested with a simulated actor (test:scheduledActionsWarnRunAndCancel). Never run for real; ends if Workstation quits; needs Automation permission
+03.22	Experimental	v0.7.0	Preview, one-minute warning, cancel and run tested with a simulated actor (test:scheduledActionsWarnRunAndCancel). Never run for real; ends if Workstation quits
+05.01	Blocked	v0.4.0	No public brightness interface on Apple silicon (DisplayServices is private). Software dimming per display is offered under 05.11
+05.02	Blocked	v0.4.0	DDC/CI needs the private IOAVService on Apple silicon
+05.03	Experimental	v0.4.0	Software contrast through the gamma table (test:warmthAndContrastShapeTheCurve). Monitor contrast needs DDC. Not applied to the live display
+05.04	Experimental	v0.4.0	Live mode list (test:liveDisplaysAreDescribed), confirm or revert tested on a simulated display (test:modeRevertsWithoutConfirmation). No real switch was made
+05.05	Experimental	v0.4.0	Chosen together with resolution, same evidence: test:modeStaysWhenConfirmed. No real switch was made
+05.06	Blocked	v0.4.0	macOS has no public rotation interface. The current angle is shown
+05.07	Experimental	v0.4.0	Move and restore positions, simulated only (test:layoutSurvivesAMissingDisplay). One display is attached here
+05.08	Experimental	v0.4.0	HiDPI modes are listed and marked, switching is simulated (test:modeStaysWhenConfirmed)
+05.09	Experimental	v0.4.0	Software warmth through gamma (test:warmthAndContrastShapeTheCurve). Not applied to the live display
+05.10	Experimental	v0.4.0	Live profile is read (test:liveProfileAndGammaAreReadable). Setting one through ColorSync was not run
+05.11	Experimental	v0.4.0	Gamma dimming with a 20% floor (test:dimmingIsPerDisplayAndResets). Labeled as software, not applied to the live display
+05.12	Experimental	v0.4.0	Links software dimming across displays (test:dimmingIsPerDisplayAndResets). Backlights cannot be synced
+05.13	Experimental	v0.4.0	Separate software settings per display (test:dimmingIsPerDisplayAndResets), simulated displays
+05.14	Experimental	v0.4.0	Screen change notification, compared by display UUID (test:dockingRestoresOnlyWhenAllowed). No cable was unplugged
+05.15	Experimental	v0.4.0	Opt-in restore for an exact display set (test:dockingRestoresOnlyWhenAllowed), simulated displays
+05.16	Implemented	v0.4.0	test:layoutSurvivesAMissingDisplay Saving, persistence and planning. Restoring was run on simulated displays only
+05.17	Experimental	v0.4.0	Eight zones for the front window (test:ultrawideZonesTileTheScreen). No ultrawide display here, needs Accessibility
+05.18	Implemented	v0.4.0	test:liveDisplaysAreDescribed test:diagnosticsDescribeEveryDisplay Report, plus test colors that were not opened
+06.01	Blocked	v0.4.0	Razer keyboard lighting needs undocumented HID feature reports, which the project does not send. No reversible change could be verified
+06.02	Blocked	v0.4.0	Razer keyboard lighting needs undocumented HID feature reports, which the project does not send. An on-screen designer exists (test:lightingDesignIsPreviewOnly) and says so
+06.03	Blocked	v0.4.0	Razer keyboard lighting needs undocumented HID feature reports, which the project does not send. Animations play in the on-screen preview only
+06.04	Blocked	v0.4.0	Razer keyboard lighting needs undocumented HID feature reports, which the project does not send. No output device for the effect
+06.05	Blocked	v0.4.0	Razer keyboard lighting needs undocumented HID feature reports, which the project does not send. No output device for the effect
+06.06	Blocked	v0.4.0	Razer keyboard lighting needs undocumented HID feature reports, which the project does not send. No output device for the effect
+06.07	Blocked	v0.4.0	Razer keyboard lighting needs undocumented HID feature reports, which the project does not send. Nothing to switch per app
+06.08	Experimental	v0.4.0	Event tap rules, tested on unposted events (test:shortcutsAndLayersRemap). Live tap needs Accessibility and was not run
+06.09	Experimental	v0.4.0	Software Option layer for arrows and F keys (test:shortcutsAndLayersRemap). The keyboard's own Fn layer is firmware
+06.10	Experimental	v0.4.0	Recorded in the app window, stops at password fields (test:macrosPlayInOrderAndStopAtPasswords). Live posting not run
+06.11	Experimental	v0.4.0	Any command can take a global combination with conflict checks (test:customCombinationsBindCommands). Live registration not run here
+06.12	Experimental	v0.4.0	61-key editor over hidutil per device (test:keyRemapsRoundTrip). Real writes were not made; macOS forgets them at restart unless reapply is on
+06.13	Experimental	v0.4.0	Counts presses only (test:typingSpeedCountsOnlyPresses). Live monitor needs Input Monitoring and was not run
+06.14	Experimental	v0.4.0	Combinations only, never plain typing (test:shortcutViewerIgnoresPlainTyping). Live monitor not run
+06.15	Experimental	v0.4.0	Labels on buttons of the front window (test:hintLabelsAreUniqueAndPrefixFree). Needs Accessibility, not run live
+06.16	Experimental	v0.4.0	Per-device pointer speed. Live read passes (test:livePointerSettingIsReadable), writes tested against a simulated tool
+06.17	Experimental	v0.4.0	Reverses wheels and trackpads separately (test:scrollReversesPerDeviceKind). Tells kinds apart, not individual devices
+06.18	Experimental	v0.4.0	HIDMouseScrollAcceleration per device (test:pointerSpeedReadsAndWrites), simulated writes only
+06.19	Experimental	v0.4.0	Buttons 3 and up to a key or command (test:mouseButtonsRunTheirTarget). Live tap not run
+06.20	Experimental	v0.4.0	GameController framework. No controller was available to connect
+06.21	Experimental	v0.4.0	Shows pressed buttons and axes at 20 Hz while open. No controller was available
+06.22	Experimental	v0.4.0	Unknown battery is shown as unavailable (test:controllerBatteryIsHonest). No controller was available
+06.23	Experimental	v0.4.0	Paired list, connect and disconnect through IOBluetooth (test:bluetoothTogglesByName, simulated).
+06.24	Implemented	v0.4.0	test:usbDevicesAreParsed Name, maker, IDs and speed from the live IORegistry
+06.25	Experimental	v0.4.0	Opt-in notices from IOKit events (test:connectionAlertsAreOptIn, test:liveUSBWatchArmsAndReleases). No physical unplug was made
+06.26	Experimental	v0.4.0	Speed and key changes saved per device and reapplied (test:deviceProfilesReapplyOnConnect), simulated tool only
+22.01	Implemented	v0.7.0	test:livePowerSourceIsRead Maximum capacity from system_profiler and measured full charge against design
+22.02	Implemented	v0.7.0	test:livePowerSourceIsRead
+22.03	Implemented	v0.7.0	test:livePowerSourceIsRead Battery pack temperature
+22.04	Implemented	v0.7.0	test:chargerIsIdentified Voltage times current, plus adapter rating
+22.05	Experimental	v0.7.0	Recorded on power events (test:historyRecordsPowerChanges, simulated states). A real charge cycle was not observed
+22.06	Experimental	v0.7.0	Recorded on power events (test:historyRecordsPowerChanges, simulated states). A real discharge was not observed
+22.07	Implemented	v0.7.0	test:batteryFieldsAreDecoded macOS estimate and our own from the present draw, shown separately
+22.08	Experimental	v0.7.0	Yearly slope of daily readings (test:wearTrendNeedsEnoughData). Needs two weeks of real data before it shows anything
+22.09	Experimental	v0.7.0	Opt-in, fires once on crossing a level (test:chargeAlertsFireOnCrossing). Not observed on a real charge
+22.10	Blocked	v0.7.0	macOS has no public charge limit interface. The page opens Battery settings
+22.11	Implemented	v0.7.0	test:chargerIsIdentified test:livePowerSourceIsRead Fields the adapter reports; many give no name
+22.12	Implemented	v0.7.0	test:livePowerSourceIsRead
+22.13	Experimental	v0.7.0	Opt-in Portable profile on low battery or Low Power Mode (test:lowBatteryAndDockProfilesEnterAndRestore), simulated power states
+22.14	Experimental	v0.7.0	Opt-in Docked profile (test:lowBatteryAndDockProfilesEnterAndRestore), simulated docking
+22.15	Implemented	v0.7.0	test:sleepLogIsParsedAndAnalyzed test:liveSleepLogIsReadable From pmset -g log
+22.16	Implemented	v0.7.0	test:sleepLogIsParsedAndAnalyzed Counts causes, time asleep and battery used
+22.17	Experimental	v0.7.0	Whole-Mac watts from undocumented telemetry (test:historyRecordsPowerChanges). Estimate, not checked against a meter
+22.18	Implemented	v0.7.0	test:wakePresetsPersist test:wakeCommandsStartAndRelease

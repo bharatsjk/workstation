@@ -1,0 +1,107 @@
+11.01	Implemented	v0.7.0	test:stepsMoveAndNest test:templatesAreValid Step list with nesting, menus and drag to reorder. Dragging by hand has not been tried.
+11.02	Implemented	v0.7.0	test:scriptsRunOnlyAfterApprovalOfTheirText Shell scripts run only after their exact text is approved; variables arrive as environment values.
+11.03	Experimental	v0.7.0	test:shortcutRunsTheWorkflowCommand Binding and the bound command are tested. A physical key press is outstanding.
+11.04	Implemented	v0.7.0	test:realAppNotificationsAreUnderstood test:triggersStaySilentUntilSwitchedOn Notification is posted by the test, in the form macOS uses.
+11.05	Implemented	v0.7.0	test:appQuitTriggerFires Same observer as app launch.
+11.06	Implemented	v0.7.0	test:timeTriggerFiresOnce test:timesRespectWeekdaysAndIntervals
+11.07	Experimental	v0.7.0	test:powerTriggersFireOnCrossings Threshold logic is tested with supplied readings. A real battery crossing is outstanding.
+11.08	Experimental	v0.7.0	test:powerTriggersFireOnCrossings Plugging in a real charger is outstanding.
+11.09	Experimental	v0.7.0	test:displayDeviceAndNetworkTriggersMatch Matching is tested. The IOKit USB notification needs a physical plug check.
+11.10	Experimental	v0.7.0	test:displayDeviceAndNetworkTriggersMatch Screen counts are supplied by the test. Connecting a real display is outstanding.
+11.11	Implemented	v0.7.0	test:folderTriggerSeesNewFiles Real folder watch on a temporary folder.
+11.12	Experimental	v0.7.0	test:displayDeviceAndNetworkTriggersMatch Matching is tested. Network names need Location permission, and a real network change is outstanding.
+11.13	Implemented	v0.7.0	test:conditionsLoopsAndVariables Unknown facts stop the run instead of counting as no.
+11.14	Implemented	v0.7.0	test:delaysWait
+11.15	Implemented	v0.7.0	test:conditionsLoopsAndVariables test:errorPolicies Runs stop after 2,000 steps.
+11.16	Implemented	v0.7.0	test:conditionsLoopsAndVariables
+11.17	Implemented	v0.7.0	test:templatesAreValid Four templates.
+11.18	Implemented	v0.7.0	test:errorPolicies History keeps step results, never script output.
+11.19	Implemented	v0.7.0	test:errorPolicies Stop, carry on or retry per step.
+11.20	Implemented	v0.7.0	test:importArrivesDisabledWithoutApprovals Imports are reviewed, disabled and carry no approvals.
+11.21	Experimental	v0.7.0	test:appleShortcutsListAndRun Tested with a stand-in tool. Running a real shortcut from the shortcuts command is outstanding.
+11.22	Implemented	v0.7.0	test:emergencyStopEndsRunsAndTriggers Command automation.stopAll.
+11.23	Implemented	v0.7.0	test:workflowNeedsAGrantForEveryCommand test:confirmationIsApprovedForExactInputsOnly
+12.01	Implemented	v0.8.0	test:ptyEchoesInput test:shellSeesItsTerminalSizeAndDirectory test:movesAndErases test:scrollRegionsAndAlternateScreen test:closingEndsTheChild Real pseudo-terminal. Lines do not reflow when the width changes, and there is no mouse reporting.
+12.02	Implemented	v0.8.0	test:tabsAndSplitsCloseTheirShells
+12.03	Implemented	v0.8.0	test:tabsAndSplitsCloseTheirShells
+12.04	Implemented	v0.8.0	test:colorsAndAttributes
+12.05	Implemented	v0.8.0	test:customProfileSetsShellAndEnvironment
+12.06	Implemented	v0.8.0	test:suggestsFromHistoryAndFiles In the command bar, from history, saved commands and file names. The shell's own completion works in the grid.
+12.07	Implemented	v0.8.0	test:highlightsCommandLines In the command bar only.
+12.08	Implemented	v0.8.0	test:readsAndSearchesHistory Reads the shell history file only when opened.
+12.09	Implemented	v0.8.0	test:bookmarksAndSavedCommandsPersist test:projectsAreDetectedAndSearchable
+12.10	Implemented	v0.8.0	test:restoresFoldersNotPrograms Tabs, splits and folders return. Programs do not.
+12.11	Implemented	v0.8.0	test:bookmarksAndSavedCommandsPersist
+12.12	Implemented	v0.8.0	test:longTasksAreAnnounced In-app notice. Delivery to Notification Center belongs to the shared notice service.
+12.13	Implemented	v0.8.0	test:keepAwakeEndsOnDemandAndOnDisable Uses the shared wake service, which test:realAssertionIsReleased checks with macOS.
+12.14	Implemented	v0.8.0	test:readsStatusBranchesAndLog Temporary repositories.
+12.15	Experimental	v0.8.0	test:githubLinksAndPublicData Links come from the remote. Public API data is opt-in and tested against a local stub, never live. No account access: gh is not installed.
+12.16	Implemented	v0.8.0	test:readsStatusBranchesAndLog
+12.17	Implemented	v0.8.0	test:readsStatusBranchesAndLog
+12.18	Implemented	v0.8.0	test:openProjectUsesTheTerminal
+12.19	Implemented	v0.8.0	test:secretsStayInTheKeychainAndOutOfLogs Tested with in-memory secrets.
+12.20	Implemented	v0.8.0	test:serversStopOnRequestAndOnDisable test:stoppingAServerEndsWhatItStarted Stopping ends the whole process group.
+12.21	Implemented	v0.8.0	test:portsShowOurOwnListener test:portStopWaitsForConfirmation
+12.22	Implemented	v0.8.0	test:secretsStayInTheKeychainAndOutOfLogs Imports .env text.
+12.23	Implemented	v0.8.0	test:dependencyManagersReadManifests test:installNeverStartsWithoutAPreview Lists direct dependencies and previews installs. A real install has not been run.
+12.24	Implemented	v0.8.0	test:jsonKeepsOrderAndNumbers
+12.25	Implemented	v0.8.0	test:base64HandlesUrlSafeAndPadding
+12.26	Implemented	v0.8.0	test:regexFindsGroupsAndStopsRunaways
+12.27	Experimental	v0.8.0	test:colorsConvert Conversion is tested. Picking from the screen needs a person at the display.
+12.28	Implemented	v0.8.0	test:uuidVersionsAreValid
+12.29	Implemented	v0.8.0	test:timestampsParseEveryUnit
+12.30	Implemented	v0.8.0	test:markdownBlocks Headings, lists, quotes, code and tables. Images and HTML are not drawn.
+12.31	Implemented	v0.8.0	test:requestTesterSendsExactlyWhatWasWritten
+12.32	Implemented	v0.8.0	test:buildsRunAndKeepTheirLogs
+12.33	Experimental	v0.8.0	test:xcodeStorageAndSimulatorsAreHonest Measured on a made-up folder, because Xcode is not installed. Read only.
+12.34	Blocked	v0.8.0	Needs Xcode, which is not installed. The list parser is tested and the page explains what is missing.
+12.35	Experimental	v0.8.0	test:sessionsAreListedFromMetadata test:onlyPlainSessionNamesReachTheCommandLine Opens Claude Code in a terminal tab. A real launch has not been run.
+12.36	Blocked	v0.8.0	Codex is not installed. The command reports that.
+12.37	Implemented	v0.8.0	test:worktreesIsolateAndRefuseToLoseWork One Git worktree and branch per agent.
+12.38	Implemented	v0.8.0	test:promptsTasksAndInstructions Edits CLAUDE.md and AGENTS.md with a preview and a backup.
+12.39	Implemented	v0.8.0	test:promptsTasksAndInstructions
+12.40	Experimental	v0.8.0	test:sessionsAreListedFromMetadata Counts tokens from session files on request. Checked with made-up files, not real sessions. Cost appears only if the tool recorded one.
+12.41	Experimental	v0.8.0	test:sessionsAreListedFromMetadata Based on file dates and running processes, so it is approximate. Not checked against a real session.
+12.42	Implemented	v0.8.0	test:checkpointLeavesHeadIndexAndFilesAlone test:checkpointWorksBeforeTheFirstCommit
+12.43	Implemented	v0.8.0	test:promptsTasksAndInstructions
+12.44	Implemented	v0.8.0	test:buildsRunAndKeepTheirLogs Build then test, stopping at the first failure. Can be scheduled as a workflow.
+12.45	Implemented	v0.8.0	test:releaseTagsAndNotes Versions, notes and local tags. Nothing is pushed.
+13.01	Implemented	v0.8.0	test:offlineSlowAndMalformedServersFailQuickly test:readsModelsAndLoadedState test:liveServerIsReadable The live test is opt-in, read only, and passed with Ollama 0.40.26.
+13.02	Blocked	v0.8.0	Needs the mlx_lm Python package, which is not installed. Only detection exists (test:storageAndRuntimeDetection).
+13.03	Implemented	v0.8.0	test:statusReportsLoadedModels test:liveServerIsReadable
+13.04	Experimental	v0.8.0	test:pullReportsProgressErrorsAndCancel test:pullShowsASizeWarningFirst Tested against a stub. No real model was downloaded.
+13.05	Experimental	v0.8.0	test:loadAndUnloadOnlyChangeKeepAlive Tested against a stub. Real models were not loaded or unloaded.
+13.06	Experimental	v0.8.0	test:storageAndRuntimeDetection Shows location, size and a missing drive. Moving the library is done in Ollama. Not checked with a real external library.
+13.07	Experimental	v0.8.0	test:readsModelsAndLoadedState File size plus context cache. Models that do not publish their attention layout, including the ones here, show file size only.
+13.08	Experimental	v0.8.0	test:benchmarksAndComparisonAreRecorded Tested against a stub. No real inference was run.
+13.09	Experimental	v0.8.0	test:benchmarksAndComparisonAreRecorded Calculated from the server's own timings. Not measured on a real model.
+13.10	Experimental	v0.8.0	test:loadAndUnloadOnlyChangeKeepAlive The setting is sent with each request. Its effect on a real model is unchecked.
+13.11	Experimental	v0.8.0	test:benchmarksAndComparisonAreRecorded Runs models one after another. Tested against a stub.
+13.12	Experimental	v0.8.0	Starts and quits the Ollama app. Not exercised.
+13.13	Experimental	v0.8.0	test:unloadIdleRefusesRecentOrUnknownActivity test:idleMeansWatchedAndQuiet test:watchingUnloadsOnlyWhenAsked Refuses when activity is recent or unknown. Tested against a stub; a live unload is outstanding.
+13.14	Experimental	v0.8.0	test:storageAndRuntimeDetection GPU load comes from the graphics driver's registry entry, model memory from Ollama. Not compared with another tool.
+13.15	Implemented	v0.8.0	test:findsByMeaningAndKeepsUpWithChanges
+13.16	Implemented	v0.8.0	test:findsByMeaningAndKeepsUpWithChanges On-device English sentence embeddings. Other languages rely on matching words.
+13.17	Implemented	v0.8.0	test:findsByMeaningAndKeepsUpWithChanges test:answersCiteIndexedDocuments Index and search are real; the answering model is a stub in the test.
+13.18	Implemented	v0.8.0	test:agentsSeeOnlyGrantedCommands test:agentsCannotConfirmForThePerson
+13.19	Implemented	v0.8.0	test:agentsSeeOnlyGrantedCommands test:agentSocketIsPrivateAndCloses
+13.20	Experimental	v0.8.0	test:agentSocketIsPrivateAndCloses A private local socket with JSON lines, off by default.
+14.01	Experimental	v0.8.0	test:sendsFoldersAndNeverOverwrites Works between two nodes on loopback. A check between two Macs is outstanding.
+14.02	Experimental	v0.8.0	Bonjour listing starts only when sharing starts. Not run, because discovery was not allowed during development.
+14.03	Implemented	v0.8.0	test:pairingCodesSurviveTypingAndScanning test:pairingNeedsTheRightCodeOnce The QR code is read from an image file or typed. No camera.
+14.04	Implemented	v0.8.0	test:progressIsReportedWhileMoving Two nodes on loopback.
+14.05	Implemented	v0.8.0	test:sendsFoldersAndNeverOverwrites test:declinedOffersMoveNothing Two nodes on loopback.
+14.06	Implemented	v0.8.0	test:sendsFoldersAndNeverOverwrites test:interruptedTransfersResume test:unsafeOffersAreRejectedWhole test:damagedFilesAreDiscarded Two nodes on loopback.
+14.07	Implemented	v0.8.0	test:clipboardTextAlwaysAsks Text only, sent and accepted by hand. Two nodes on loopback.
+14.08	Implemented	v0.8.0	test:tamperingClosesTheChannel X25519, Ed25519 and ChaCha20-Poly1305 from CryptoKit. The protocol has had no outside review.
+14.09	Implemented	v0.8.0	test:pairingNeedsTheRightCodeOnce test:forgottenDevicesAreRefused Two nodes on loopback.
+14.10	Implemented	v0.8.0	test:loopbackIsListedWithCounters test:routeDnsAndNeighborsAreReadLocally
+14.11	Experimental	v0.8.0	test:parsesToolOutput Uses the networkQuality tool in macOS after a data warning. A real test was not run.
+14.12	Implemented	v0.8.0	test:pingAndConnectOnLoopback
+14.13	Experimental	v0.8.0	Signal, noise and rate from CoreWLAN. No automated check. The network name needs Location permission.
+14.14	Implemented	v0.8.0	test:routeDnsAndNeighborsAreReadLocally test:loopbackIsListedWithCounters
+14.15	Experimental	v0.8.0	test:parsesToolOutput Uses nettop on request, about five seconds. Counts only connections that are open at that moment.
+14.16	Implemented	v0.8.0	test:usageLedgerSurvivesRestarts Daily totals, off by default.
+14.17	Experimental	v0.8.0	test:networkModuleIsQuietByDefault The change logic is tested. Dropping a real connection is outstanding.
+14.18	Implemented	v0.8.0	test:routeDnsAndNeighborsAreReadLocally
+14.19	Implemented	v0.8.0	test:routeDnsAndNeighborsAreReadLocally test:parsesToolOutput Lists devices this Mac already knows. Nothing is scanned.

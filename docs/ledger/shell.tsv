@@ -1,0 +1,107 @@
+01.01	Implemented	v0.2.0	test:searchRanksAndRunsByKeyboard. One field over commands, tools, answers and module results
+01.02	Implemented	v0.2.0	test:launchFindsInstalledApps, palette hit runs apps.launch
+01.03	Experimental	v0.2.0	Folder walk covered by test:fileSearchWalksAFolder. Whole-Mac search uses Spotlight, so drives Spotlight has not indexed are missed
+01.04	Implemented	v0.1.0	test:fuzzyRanksSensibly
+01.05	Implemented	v0.2.0	test:aliasesFavoritesAndWebShortcutsAppear
+01.06	Implemented	v0.2.0	test:calculatorHandlesPrecedenceAndRejectsNonsense, history in test:searchRanksAndRunsByKeyboard
+01.07	Experimental	v0.2.0	Parsing, conversion and date in test:currencyUsesDatedRates. The live ECB download runs only on request and was not exercised
+01.08	Implemented	v0.2.0	test:unitsConvertWithinOneKind
+01.09	Implemented	v0.2.0	test:dictionaryDefinesWords, system dictionaries
+01.10	Experimental	v0.9.0	Uses Apple's on-device Translation. Needs language packs the user downloads, so not run here
+01.11	Implemented	v0.2.0	test:webShortcutsEncodeAndStayOnTheWeb
+01.12	Implemented	v0.2.0	test:webShortcutsEncodeAndStayOnTheWeb and test:aliasesFavoritesAndWebShortcutsAppear
+01.13	Implemented	v0.5.0	test:paletteSearchesClipboardOnlyWhenOn
+01.14	Experimental	v0.2.0	20 panes listed and searchable in test:aliasesFavoritesAndWebShortcutsAppear. Opening each pane was not checked live
+01.15	Implemented	v0.9.0	test:inputsThenResult
+01.16	Implemented	v0.9.0	test:snippetsExpandAndForgetOnReset
+01.17	Experimental	v0.9.0	Matching in test:snippetsExpandAndForgetOnReset. Typing into other apps needs Accessibility, not granted during development
+01.18	Implemented	v0.2.0	test:symbolsComeFromUnicode
+01.19	Implemented	v0.2.0	test:aliasesFavoritesAndWebShortcutsAppear. Apps opened while Workstation runs and files opened from it
+01.20	Implemented	v0.2.0	test:historyFavoritesAndFrequency
+01.21	Experimental	v0.2.0	Binding and conflicts in test:shortcutConflictsAreCaught. Registered through Carbon at launch, physical key press not automated
+01.22	Implemented	v0.2.0	test:phrasesBecomePreviewedCommands. Fixed phrase patterns, no language model
+01.23	Implemented	v0.9.0	test:extensionsNeedApprovalAndStopWhenChanged. Local folders only
+01.24	Implemented	v0.2.0	test:historyFavoritesAndFrequency. Inputs are not recorded
+01.25	Implemented	v0.2.0	test:historyFavoritesAndFrequency, one-week half-life
+19.01	Implemented	v0.9.0	test:notesAndTasksPersist
+19.02	Implemented	v0.9.0	test:stickyNotesReturnToTheirPlace Floating panels edit the same stored note as test:notesAndTasksPersist
+19.03	Implemented	v0.9.0	test:markdownParses, edit and preview
+19.04	Implemented	v0.9.0	test:notesAndTasksPersist and test:agendaMergesSources
+19.05	Experimental	v0.9.0	Merge logic in test:agendaMergesSources with a fake source. Calendar permission not granted during development
+19.06	Experimental	v0.9.0	Merge logic in test:agendaMergesSources with a fake source. Reminders permission not granted during development
+19.07	Implemented	v0.9.0	test:pomodoroCyclesAndSurvivesSleep
+19.08	Implemented	v0.9.0	test:stopwatchBanksTime
+19.09	Implemented	v0.9.0	test:countdownFinishesAndRecordsFocus
+19.10	Experimental	v0.9.0	Scheduling in test:alarmsPickTheNextDay. Rings only while Workstation runs and the Mac is awake
+19.11	Implemented	v0.9.0	test:worldClocks
+19.12	Implemented	v0.9.0	test:agendaMergesSources
+19.13	Implemented	v0.9.0	test:countdownFinishesAndRecordsFocus
+19.14	Implemented	v0.9.0	test:usageKeepsNamesAndSecondsOnly. Opt-in
+19.15	Implemented	v0.9.0	test:usageKeepsNamesAndSecondsOnly. Workstation's own record, not Apple Screen Time
+19.16	Implemented	v0.9.0	test:countdownFinishesAndRecordsFocus and test:usageKeepsNamesAndSecondsOnly
+19.17	Blocked	v0.9.0	Needs a Safari extension or a signed network filter. Editing /etc/hosts needs administrator access, which is out of bounds
+19.18	Experimental	v0.9.0	Decision in test:focusHidesOnlyChosenApps. Hides chosen apps, never quits them. Hiding live apps was not run
+19.19	Experimental	v0.9.0	Focus mode covers desktop icons and holds notices, test:builtInModesUseRealControls. System Focus has no public switch
+19.20	Implemented	v0.9.0	test:previewReadsAndNeverWrites and test:builtInModesUseRealControls. Presets are modes
+20.01	Implemented	v0.1.0	test:idleShellMakesNoRequests. Network commands are explicit
+20.02	Experimental	v0.9.0	Gate in test:lockCoversPersonalPages. Touch ID prompt not automated
+20.03	Implemented	v0.5.0	test:vaultRoundTripAndTamper. Clipboard history is sealed. Notes and tasks rely on FileVault
+20.04	Experimental	v0.1.0	Same interface tested in memory by test:vaultRoundTripAndTamper. The real Keychain was left untouched during development
+20.05	Implemented	v0.2.0	test:deniedPermissionExplainsItself. Privacy page lists all nine
+20.06	Experimental	v0.9.0	Public CoreAudio and CoreMediaIO in-use flags. macOS does not reveal which app
+20.07	Implemented	v0.6.0	test:signaturesAndChecksums
+20.08	Implemented	v0.6.0	test:signaturesAndChecksums
+20.09	Implemented	v0.5.0	test:excludesPrivateAndPasswordApps
+20.10	Blocked	v0.5.0	Browsers expose no reliable private-window signal to other apps. Exclude a whole browser in Clipboard instead
+20.11	Implemented	v0.9.0	test:photoMetadataIsRemovedAndOrientationKept and test:videoMetadataIsRemoved
+20.12	Implemented	v0.9.0	test:privacyModePausesAndReturns
+20.13	Implemented	v0.1.0	test:redactsSecretsInLogs
+20.14	Implemented	v0.7.0	test:everyCallerGetsTheSameChecks
+20.15	Implemented	v0.1.0	test:idleShellMakesNoRequests. No sign-in code exists
+20.16	Implemented	v0.1.0	test:idleShellMakesNoRequests. No ad code exists
+20.17	Implemented	v0.1.0	test:idleShellMakesNoRequests. No telemetry code exists
+20.18	Implemented	v0.9.0	test:encryptedBackupRoundTrip
+23.01	Implemented	v0.2.0	test:everyPageRenders and test:overviewLayoutPersists
+23.02	Experimental	v0.2.0	Order persists in test:overviewLayoutPersists. The drag gesture itself was not automated
+23.03	Experimental	v0.2.0	Chart height is draggable and has an accessibility action. Gesture not automated
+23.04	Implemented	v0.2.0	test:everyPageRenders. System split view with collapse
+23.05	Implemented	v0.2.0	test:searchRanksAndRunsByKeyboard
+23.06	Implemented	v0.2.0	test:historyFavoritesAndFrequency
+23.07	Implemented	v0.2.0	test:pausedWindowsStopSampling
+23.08	Implemented	v0.2.0	test:overviewLayoutPersists
+23.09	Implemented	v0.2.0	test:noticesCollectAndClear
+23.10	Implemented	v0.2.0	test:navigationRemembers
+23.11	Implemented	v0.2.0	test:navigationRemembers
+23.12	Implemented	v0.1.0	test:everyPageRenders. SwiftUI and AppKit controls throughout
+23.13	Implemented	v0.2.0	test:appearanceOptionsResolve
+23.14	Implemented	v0.2.0	test:appearanceOptionsResolve
+23.15	Experimental	v0.2.0	One 160 ms page transition, off with Reduce Motion. Smoothness not measured
+23.16	Implemented	v0.2.0	test:appearanceOptionsResolve
+23.17	Implemented	v0.2.0	test:themesStayReadable
+23.18	Implemented	v0.2.0	test:appearanceOptionsResolve and collapsible sidebar
+23.19	Experimental	v1.0.0	Palette keys in test:searchRanksAndRunsByKeyboard, native focus order elsewhere. No full VoiceOver pass by a person
+23.20	Implemented	v0.2.0	test:searchRanksAndRunsByKeyboard. Non-activating panel
+23.21	Experimental	v0.2.0	Default when the window is closed. Option to stay out of the Dock was not checked live
+23.22	Experimental	v0.2.0	Palette opens on the display with the pointer. Only one display was connected
+23.23	Implemented	v0.1.0	test:disablingAModuleStopsEverything
+23.24	Implemented	v0.2.0	test:shortcutConflictsAreCaught
+23.25	Implemented	v0.2.0	test:settingsPersistExportAndImport
+23.26	Implemented	v0.9.0	test:encryptedBackupRoundTrip
+23.27	Experimental	v1.0.0	Reads a release file you choose, test:releaseFeedRespectsChannels. There is no public feed
+23.28	Implemented	v1.0.0	test:releaseFeedRespectsChannels
+23.29	Implemented	v1.0.0	test:versionHistoryIsBundled
+23.30	Pending	later	A future item by definition. Local extensions work today, see 01.23
+23.31	Implemented	v0.2.0	test:diagnosticsHoldNothingPersonal
+23.32	Implemented	v0.2.0	test:everyPageRenders. Three dismissible rows, no questionnaire
+24.01	Implemented	v0.7.0	test:restoreReturnsOwnedAndKeepsManual
+24.02	Experimental	v0.7.0	test:builtInModesUseRealControls and test:signatureWorkflowRestores with simulated settings. Lighting preset is unavailable, see 06.01
+24.03	Experimental	v0.7.0	test:builtInModesUseRealControls. Window and project steps need Accessibility or a saved project
+24.04	Experimental	v0.7.0	test:builtInModesUseRealControls. Loading a model was not run, to avoid disturbing the real server
+24.05	Experimental	v0.7.0	test:builtInModesUseRealControls. Color profile assignment is read-only, so it sets neutral warmth. Creative apps are added through Edit
+24.06	Experimental	v0.7.0	test:builtInModesUseRealControls. System Focus has no public switch, so only chosen apps and Workstation notices are held
+24.07	Implemented	v0.7.0	test:builtInModesUseRealControls and test:timedModeRestoresItself
+24.08	Experimental	v0.7.0	test:builtInModesUseRealControls. Needs a second display for a physical check
+24.09	Experimental	v0.7.0	test:builtInModesUseRealControls. Notices from other apps stay visible, and the preview says so
+24.10	Experimental	v0.7.0	test:builtInModesUseRealControls. Dimming needs a second display. Output and player are added through Edit
+24.11	Implemented	v0.7.0	test:builtInModesUseRealControls and test:timedModeRestoresItself. Real assertion checked in test:realAssertionIsReleased
+24.12	Implemented	v0.7.0	test:customModesPersistAndRun

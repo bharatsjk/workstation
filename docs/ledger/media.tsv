@@ -1,0 +1,103 @@
+04.01	Experimental	v0.4.0	test:tilesCoverTheScreen test:tilingAndRestoreThroughCommands. Geometry and commands pass against a simulated window server. Live Accessibility calls not verified, because the permission was never granted during development
+04.02	Experimental	v0.4.0	test:tilesCoverTheScreen. Geometry and commands pass against a simulated window server. Live Accessibility calls not verified, because the permission was never granted during development
+04.03	Experimental	v0.4.0	test:tilesCoverTheScreen covers thirds, two thirds and sixths on odd sizes. Geometry and commands pass against a simulated window server. Live Accessibility calls not verified, because the permission was never granted during development
+04.04	Experimental	v0.4.0	test:fractionsParse test:tilingAndRestoreThroughCommands. Geometry and commands pass against a simulated window server. Live Accessibility calls not verified, because the permission was never granted during development
+04.05	Experimental	v0.4.0	Every placement and nudge is a command that takes a shortcut. test:tilingAndRestoreThroughCommands. Geometry and commands pass against a simulated window server. Live Accessibility calls not verified, because the permission was never granted during development
+04.06	Experimental	v0.4.0	Opt-in. test:edgesAndCornersSnap covers the zones. Dragging a real window and the outline were not tried live
+04.07	Experimental	v0.4.0	test:movingBetweenDisplaysFits covers centering. Geometry and commands pass against a simulated window server. Live Accessibility calls not verified, because the permission was never granted during development
+04.08	Experimental	v0.4.0	test:tilingAndRestoreThroughCommands restores the original frame after several moves. Geometry and commands pass against a simulated window server. Live Accessibility calls not verified, because the permission was never granted during development
+04.09	Experimental	v0.4.0	macOS has no public way to keep another app's window on top. Workstation floats its own live picture of it instead. test:pinsClampOpacityAndClose covers the panel. The live stream was not run
+04.10	Experimental	v0.4.0	No public API fades other apps' windows. Opacity works on Workstation pins. test:pinsClampOpacityAndClose
+04.11	Experimental	v0.4.0	Built-in player offers system picture in picture through AVPlayerView, and any window can be pinned as a live picture. Neither was run live
+04.12	Experimental	v0.4.0	test:movingBetweenDisplaysFits test:tilingAndRestoreThroughCommands. Geometry and commands pass against a simulated window server. Live Accessibility calls not verified, because the permission was never granted during development
+04.13	Experimental	v0.4.0	test:twoDisplayRestoreWithAMissingDisplay test:layoutsMatchTitlesAndReportClosedApps. Displays saved by UUID. Geometry and commands pass against a simulated window server. Live Accessibility calls not verified, because the permission was never granted during development
+04.14	Experimental	v0.4.0	Opt-in. test:automaticRestoreNeedsOptInAndExactDisplays. Real display plug and unplug not tried
+04.15	Experimental	v0.4.0	test:rulesGroupsAndWorkspaces. Applying on app launch was not tried live. Geometry and commands pass against a simulated window server. Live Accessibility calls not verified, because the permission was never granted during development
+04.16	Experimental	v0.4.0	test:rulesGroupsAndWorkspaces. Geometry and commands pass against a simulated window server. Live Accessibility calls not verified, because the permission was never granted during development
+04.17	Experimental	v0.4.0	Switches between saved layouts and minimizes the rest, with a preview. test:rulesGroupsAndWorkspaces. macOS Spaces have no public switching API
+04.18	Experimental	v0.4.0	Searchable switcher bound to a shortcut. test:switcherFiltersAndWraps covers the list. Does not replace Command-Tab. Panel not opened live
+04.19	Experimental	v0.4.0	ScreenCaptureKit thumbnails in the switcher when Screen Recording is allowed, app icons otherwise. Not run live
+04.20	Experimental	v0.4.0	test:tilingAndRestoreThroughCommands. Geometry and commands pass against a simulated window server. Live Accessibility calls not verified, because the permission was never granted during development
+04.21	Experimental	v0.4.0	Reversible cover window between icons and apps. test:iconCoverSitsAboveIconsAndLeaves checks real windows and levels off screen. Not shown on the real desktop
+15.01	Experimental	v0.9.0	Process taps, macOS 14.4 and later, started by the user. test:routedAudioIsScaledIntoTheOutput runs the audio-thread code on real buffers. No live app was tapped
+15.02	Experimental	v0.9.0	test:devicesVolumeAndMicThroughCommands. Real device reads pass in test:realDeviceListIsConsistent. Changing a real device was not allowed during development
+15.03	Experimental	v0.9.0	test:profilesAndCombinedOutputs. Real device reads pass in test:realDeviceListIsConsistent. Changing a real device was not allowed during development
+15.04	Experimental	v0.9.0	test:profilesAndCombinedOutputs applies saved output, input and volume, and reports missing devices. Real device reads pass in test:realDeviceListIsConsistent. Changing a real device was not allowed during development
+15.05	Implemented	v0.9.0	test:equalizerChangesTheRightFrequencies measures a real file through the tap used by the built-in player. The all-sound equalizer uses the same processor on a process tap and is not verified live
+15.06	Implemented	v0.9.0	test:presetsPersist test:equalizerChangesTheRightFrequencies. Built-in and saved equalizer presets
+15.07	Implemented	v0.9.0	test:spectrumFindsTheTone test:hiddenVisualizerStopsRendering. Shows Workstation routes. Timer and sample copy stop when hidden
+15.08	Experimental	v0.9.0	Level meter and hear yourself through AVCaptureSession. The microphone was never opened during development
+15.09	Experimental	v0.9.0	Command audio.toggleMic takes a shortcut and falls back to input level. test:devicesVolumeAndMicThroughCommands. Real device reads pass in test:realDeviceListIsConsistent. Changing a real device was not allowed during development
+15.10	Experimental	v0.9.0	Bluetooth devices are listed and selectable. Connecting a paired device uses IOBluetooth, needs a usage text in the app bundle and was not tried
+15.11	Experimental	v0.9.0	test:equalizerChangesTheRightFrequencies covers balance inside the processor. Device balance uses Core Audio. Real device reads pass in test:realDeviceListIsConsistent. Changing a real device was not allowed during development
+15.12	Experimental	v0.9.0	Previewed command creates and removes a combined device. test:profilesAndCombinedOutputs uses simulated devices. No real device was created
+15.13	Experimental	v0.9.0	Opt-in and event driven. test:automaticSwitchingKeepsManualChoices. Real device reads pass in test:realDeviceListIsConsistent. Changing a real device was not allowed during development
+15.14	Experimental	v0.9.0	Chosen output per app through a private tap. test:routingDescriptionsArePrivateAndMuteOnlyWhenRead. Not run live
+15.15	Experimental	v0.9.0	test:volumeStepsLandOnTheGrid covers the step logic and command. Real device reads pass in test:realDeviceListIsConsistent. Changing a real device was not allowed during development
+15.16	Experimental	v0.9.0	Records the current input to M4A. The microphone was never opened during development
+16.01	Implemented	v0.9.0	test:playerStepsSnapshotsSubtitlesAndResumes opens a generated MP4 in the player
+16.02	Experimental	v0.9.0	MP4, MOV, M4A, WAV, AIFF, CAF, FLAC and Apple Lossless pass in test:audioConvertsBetweenFormats and test:convertTrimExtractAndGIF. MKV, WebM and AVI are refused with a reason, because macOS has no decoder
+16.03	Implemented	v0.9.0	test:positionsAndPlaylistsPersistPrivately opens and seeks audio in the player
+16.04	Implemented	v0.9.0	test:parsesSRTAndVTT test:readsOldEncodingsAndFindsTheFileBeside test:playerStepsSnapshotsSubtitlesAndResumes
+16.05	Implemented	v0.9.0	test:playerStepsSnapshotsSubtitlesAndResumes sets the player rate. 0.25 to 3 times
+16.06	Experimental	v0.9.0	AVPlayerView picture in picture is enabled. Opening it needs a visible window and was not tried
+16.07	Implemented	v0.9.0	test:hardwareDecoderIsUsedForH264 asks a real decoder session. The player shows the answer for each file
+16.08	Implemented	v0.9.0	test:positionsAndPlaylistsPersistPrivately. Stored on this Mac only and left out of settings exports
+16.09	Implemented	v0.9.0	test:positionsAndPlaylistsPersistPrivately test:resumeSkipsShortAndFinished
+16.10	Implemented	v0.9.0	test:playerStepsSnapshotsSubtitlesAndResumes moves exactly one frame
+16.11	Implemented	v0.9.0	test:playerStepsSnapshotsSubtitlesAndResumes checks the pixels of the saved frame
+16.12	Implemented	v0.9.0	test:compressionShrinksOrRefuses. Refuses when the result would be larger
+16.13	Implemented	v0.9.0	test:convertTrimExtractAndGIF. MP4, MOV and M4V
+16.14	Implemented	v0.9.0	test:convertTrimExtractAndGIF
+16.15	Implemented	v0.9.0	test:audioConvertsBetweenFormats checks length and level in six formats. macOS cannot write MP3
+16.16	Implemented	v0.9.0	test:imagesConvertResizeAndCompress
+16.17	Implemented	v0.9.0	test:imagesConvertResizeAndCompress. Never enlarges
+16.18	Implemented	v0.9.0	test:imagesConvertResizeAndCompress. JPG, PNG, HEIC, TIFF, GIF and BMP
+16.19	Implemented	v0.9.0	test:convertTrimExtractAndGIF test:imagesConvertResizeAndCompress. From video or images
+16.20	Implemented	v0.9.0	test:convertTrimExtractAndGIF
+16.21	Implemented	v0.9.0	test:batchContinuesPastFailuresAndNeverOverwrites
+16.22	Implemented	v0.9.0	test:photoMetadataIsRemovedAndOrientationKept test:videoMetadataIsRemoved test:pdfsMergeSplitCompressAndClean search the output bytes
+16.23	Implemented	v0.9.0	test:pdfsMergeSplitCompressAndClean. Shrinks pictures and keeps text selectable
+16.24	Implemented	v0.9.0	test:pdfsMergeSplitCompressAndClean
+17.01	Experimental	v0.9.0	test:capturesSaveNameAndRemember covers the flow with a synthetic screen. No real screen was captured during development
+17.02	Experimental	v0.9.0	test:capturesSaveNameAndRemember with a synthetic window. No real screen was captured during development
+17.03	Experimental	v0.9.0	test:capturesSaveNameAndRemember with a synthetic screen. No real screen was captured during development
+17.04	Experimental	v0.9.0	test:scrollingFramesJoinExactly rebuilds a page pixel for pixel. Pages with sticky headers may not line up. No real screen was captured during development
+17.05	Experimental	v0.9.0	ScreenCaptureKit file recording. test:recordingOptionsReachTheStream checks settings only. No real screen was captured during development
+17.06	Experimental	v0.9.0	Recording option, excluding Workstation. test:recordingOptionsReachTheStream checks settings only. Not recorded live
+17.07	Experimental	v0.9.0	Floating camera picture that recordings include. The camera was never opened during development
+17.08	Experimental	v0.9.0	Recording option through ScreenCaptureKit. test:recordingOptionsReachTheStream checks settings only. Not recorded live
+17.09	Experimental	v0.9.0	Records a region, then converts it. The conversion passes in test:convertTrimExtractAndGIF. No real screen was captured during development
+17.10	Implemented	v0.9.0	test:annotationsDrawWhereExpected checks pixels for arrows, lines, boxes, ovals, pen, highlight, text and numbers
+17.11	Implemented	v0.9.0	test:redactionDestroysPixelsInTheExportedFile proves the exported PNG, JPG and HEIC hold none of the hidden area. Blur is labeled as reversible
+17.12	Implemented	v0.9.0	test:backgroundsFrameTheCapture
+17.13	Implemented	v0.9.0	test:textIsRecognizedAndCopied runs on-device Vision on a drawn picture
+17.14	Implemented	v0.9.0	test:paletteFindsTheMainColors. The on-screen eyedropper uses the system picker and was not tried
+17.15	Experimental	v0.9.0	Preview panel for six seconds after a capture. Not shown live
+17.16	Implemented	v0.9.0	test:capturesSaveNameAndRemember. A list of files, kept out of settings exports
+17.17	Experimental	v0.9.0	test:capturesSaveNameAndRemember and test:pinsClampOpacityAndClose check the panel without showing it on the real desktop
+17.18	Implemented	v0.9.0	test:capturesSaveNameAndRemember saves to a chosen folder, with or without copying
+17.19	Implemented	v0.9.0	test:namesAreSafe test:capturesSaveNameAndRemember
+17.20	Experimental	v0.9.0	test:keystrokesHideTypingAndPasswords covers the filter, including secure input. The key monitor needs Input Monitoring and was not run
+17.21	Experimental	v0.9.0	ScreenCaptureKit draws clicks in recordings, checked as a setting in test:recordingOptionsReachTheStream. The pointer ring also pulses on click. Not recorded live
+18.01	Experimental	v0.9.0	test:wallpapersChangePerDisplayAndComeBack. The real wallpaper was not changed during development
+18.02	Experimental	v0.9.0	test:liveVideoStopsOnBatteryAndReleasesEverything uses a real player and windows, never shown on the real desktop
+18.03	Experimental	v0.9.0	Contours and Dial. test:pausedArtworkStopsDrawing renders the real view off screen. Not shown on the real desktop
+18.04	Experimental	v0.9.0	Tide parts around the pointer. test:tideMovesAwayFromThePointer covers the motion. Not shown on the real desktop
+18.05	Experimental	v0.9.0	test:wallpapersChangePerDisplayAndComeBack. The real wallpaper was not changed during development
+18.06	Experimental	v0.9.0	test:wallpaperRotationFollowsTheClock. One timer for the next change. The real wallpaper was not changed during development
+18.07	Implemented	v0.9.0	test:playbackPausesForBatteryCoverAndSleep test:liveVideoStopsOnBatteryAndReleasesEverything stop a real player
+18.08	Experimental	v0.9.0	test:widgetsPersistAndClose builds the real windows without showing them on the desktop
+18.09	Experimental	v0.9.0	Clock and world clock widgets. test:monthGridIsCorrect checks a time zone, test:widgetsPersistAndClose the window. Not shown on the real desktop
+18.10	Experimental	v0.9.0	Widget reads shared readings and counts as a viewer only while visible. test:widgetsPersistAndClose. Not shown on the real desktop
+18.11	Experimental	v0.9.0	Month widget. test:monthGridIsCorrect. Shows no events. Not shown on the real desktop
+18.12	Experimental	v0.9.0	Widget draws levels only while sound routing runs. The meter passes in test:hiddenVisualizerStopsRendering. Not run with live sound
+18.13	Experimental	v0.9.0	Automatic hiding of the menu bar through System Events. test:systemEventsScriptsCompile compiles the script without running it. Workstation's own menu bar content belongs to the app shell
+18.14	Blocked	v0.9.0	macOS has no public API to arrange other apps' menu bar items. Command-drag works by hand. Depends on Apple providing one
+18.15	Experimental	v0.9.0	Previewed changes to hiding, size, edge and magnification. test:dockChangesArePreviewedAndMinimalRestores uses a simulated Dock, test:systemEventsScriptsCompile the real scripts. The real Dock was not changed
+18.16	Experimental	v0.9.0	test:iconCoverSitsAboveIconsAndLeaves. Also a previewed Finder setting. Neither was used on the real desktop
+18.17	Experimental	v0.9.0	Ring, click pulse and find the pointer. Opt-in. Not shown live
+18.18	Experimental	v0.9.0	test:appearanceScheduleCrossesMidnight. The real appearance was not switched
+18.19	Experimental	v0.9.0	Workstation accent passes in test:accentAndThemeImport. macOS has no public API to set the system accent, so a button opens its settings
+18.20	Implemented	v0.9.0	test:accentAndThemeImport exports, imports and rejects a broken file
+18.21	Experimental	v0.9.0	Runs through the mode journal and restores. test:dockChangesArePreviewedAndMinimalRestores with a simulated desktop. Not run on the real one

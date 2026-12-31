@@ -47,3 +47,7 @@ macOS asks for a permission only when you first use a feature that needs it. Cli
 ## Layout
 
 `WSCore` holds the shared services. `WSSystem`, `WSFiles`, `WSDeveloper` and `WSMedia` hold the tools. `Workstation` is the shell. [Architecture](docs/ARCHITECTURE.md) has the details, and [the checklist](docs/CHECKLIST.md) lists every planned feature.
+
+## License
+
+The code is under the [MIT License](LICENSE). The bundled Bodoni Moda font has its own licence, the [SIL Open Font License](Resources/Fonts/BodoniModa-OFL.txt).
